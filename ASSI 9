@@ -1,0 +1,70 @@
+                 TESTING LEVELS :
+
+
+    -> DIFFERENCE BRTTWEEN BLACKBOX AND WHITEBOX TESTING;
+
+           **WHITE BOX;
+
+                   * Testing the software without knowing its internal code or structure.
+                   * focuses on the output.
+                   * tester doesn't need programming knowledge.
+                   * Based on requirements and functionality.
+                   * Usually done by testers or QA team.
+                   * Testing login functionality by entering username and password.
+ 
+          **BLACK BOX;
+
+                   *Testing the software with full knowledge of the internal code and logic.
+                   * Focuses on the code how the system works internally.
+                   * Tester must have programming and code understanding.
+                   * Based on code structure, logic and paths.
+                   * Usually done by developers.
+                   * Checki9ng if the code correctly validates users input and handles errors.
+
+
+
+  -> WHAT IS NON-FUNCTIONAL TESTING;
+
+           * Non-functional testing is a type of software testing that focuses on the quality attributes of software system.
+rather than its specific behaviors or functions.
+
+
+          examples;
+
+                * performance testing
+                * load testing
+                * stress testing
+                * scalability testing
+                * security testing
+                * usability testing
+                * compatibility testing
+                * reliability testing
+                * accessibility testing
+
+
+-> EXPLAIN THE SIGNIFICANCE OF INTEGRATION TESTING;
+
+           * integration Testing is a software testing level where individual modules or components are combined and tested as a group.
+           * It ensures that the modules work together correctly after unit testing.
+           * Integration Testing is the second level of software testing, performed after Unit Testing.
+* It involves combining two or more individual modules and testing them as a single unit to check if they work together correctly.
+
+ 
+-> site in Chrome browser and iPhone;
+
+         ->Compatibility testing
+                 *To verifies application behaves  different environments — such as browsers, devices, Os, and networks.
+                 *If defects appear only on iPhone 6, it indicates device or browser compatibility issues.
+
+
+  -> ACCESSIBILITY TESTING AND ITS IMPORTANT;
+
+           * Verifying that the software is usable by individuals with disabilities, adhering to accessibility standards.
+           * It checks compliance with standards like WCAG (Web Content Accessibility Guidelines),TestNG.
+
+        * Importance:
+
+             ->Improves overall user experience and usability.
+             -> Makes the site easier to use for all users
+             -> Web Rules can follows as WCAG (Web Content Accessibility Guidelines).
+ 
